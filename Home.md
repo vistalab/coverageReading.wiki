@@ -29,13 +29,16 @@ Rosemary will get her Chen emails describing the methods and paste them in here.
 
 ## Bars with words, faces, and objects pRF methods
 ### Stimulus set
+
+**TODO** The image files are large and don't work well with github ... put them somewhere else. 
+
 ### Software that controlled the presentation
 
 1.  Go to this page: http://kendrickkay.net/analyzePRF/  and follow steps 1-5 under Stimulus presentation code. 
 2.  In the script call_retinotopyKnk.m (located in coverageReading/retinotopyStimuli/knkret/) make the necessary edits in the cell "modify here"
 3. Run it!
 
-*Other notes*
+**Other notes**
 *  The 'g' button will start the stimulus
 *  Once the experiment starts, the 'q' button will let it exit gracefully
 *  A params file with all information (stimulus, subject responses) is saved to the same directory where this call_retinotopyKnk.m script is located.
