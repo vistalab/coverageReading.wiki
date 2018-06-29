@@ -1,8 +1,6 @@
 This wiki describes Rosemary Le's experimental work and analysis in two papers
 
-* Reference 1:  JOV paper
-
-[The field of view available to the cortical reading circuitry, 2017](http://jov.arvojournals.org/article.aspx?articleid=2618824&resultClick=1)
+* [The field of view available to the cortical reading circuitry, 2017](http://jov.arvojournals.org/article.aspx?articleid=2618824&resultClick=1)
 ```
 The field of view available to the cortical reading circuitry, 2017
 Rosemary Le, Nathan Witthoft, Michal Ben-Shachar and Brian Wandell
