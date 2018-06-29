@@ -23,14 +23,17 @@ The localizer was modified from Anthony Stigliani's code package. The steps to m
 
 ### Stimulus set
 
-**Face stimuli**: TODO: store somewhere that is not github
+**Face stimuli**: adult_grayBackground directory. TODO: store somewhere that is not github
 
-**Word stimuli**: TODO: store somewhere that is not github
+**Word stimuli**:  TODO: store somewhere that is not github
 
 ### Software that controlled the presentation
 
-1. Install the code here: https://github.com/astigliani/fLoc which will set up the directories (data, functions, scripts, and stimuli). Documentation for this code is at: http://vpnl.stanford.edu/fLoc/. 
-2.  Next set up the **stimuli** directory. 
+1.  Install the code here: https://github.com/astigliani/fLoc which will set up the directories (data, functions, scripts, and stimuli). Documentation for this code is at: http://vpnl.stanford.edu/fLoc/. 
+2.  Go into the **stimuli** directory. Delete all directories except the **scrambled**.
+3.  Next we set up the face stimuli: Copy the **adult_grayBackground** directory from _____ and place it at the same level as **scrambled**.
+4.  Next we set up the word stimuli: Copy the **hebrew** directory from ____ and put it at the same level as **scrambled** 
+5.  Now we're ready to run. Open the runMe_ScriptLocalizer_tiled.m script
 
 ## Checkerboard pRF methods
 ### Stimulus set
@@ -38,7 +41,7 @@ The stimulus is included in the **vistadisp** repository.
 Make sure this repository is in your Matlab path. 
 
 ### Software that controlled the presentation
-1. Navigate to coverageReading/retinotopyStimuli/
+1. Navigate to coverageReading/retAndLocStimuli/
 2. In the Matlab command window, type:
 
 `load paramsForRet_5min.mat`
@@ -57,7 +60,7 @@ The location of the saved image matrix will be indicated in the params.saveMatri
 ### Software that controlled the presentation
 
 1.  Go to this page: http://kendrickkay.net/analyzePRF/  and follow steps 1-5 under Stimulus presentation code. 
-2.  In the script call_retinotopyKnk.m (located in coverageReading/retinotopyStimuli/) make the necessary edits in the cell "modify here"
+2.  In the script call_retinotopyKnk.m (located in coverageReading/retAndLocStimuli/) make the necessary edits in the cell "modify here"
 3. Run it!
 
 **Other notes**
