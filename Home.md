@@ -61,9 +61,62 @@ These scripts can be found in coverageReading/figures/
 
 **Figure 1**: 
 * Screenshots of the experiment
+
 **Figure 2**: 
 * Screenshots of the experiment
 * figScript_coverage_individual.m
+
+**Figure 3**:
+* A: meshimg_screenShot.m + Photoshop savvy
+* B: figScript_coverage_contours_generic_individual.m
+* C: figScript_coverage_contours_generic.m
+
+**Figure 4**:
+* figScript_coverage_contours_generic_individual
+
+**Figure 5**:
+* figScript_coverage_contours_generic
+
+**Figure 6**:
+* A: summary_individual_varExp
+* B: tSeries_plotVoxelMultipleRms
+* C: figScript_coverage_contours_generic
+
+**Figure 7**:
+* A: meshimg_screenShot
+* B: figScript_coverage_bootstrapOverIndividuals.m +
+figScript_coverage_contours_generic +
+powerpoint savvy
+
+**Figure 8**:
+* A and C: figScript_coverage_contours_generic_individual
+* B and D: figScript_coverage_bootstrapOverIndividuals.m +
+figScript_coverage_contours_generic +
+powerpoint savvy
+
+**Figure 9**:
+* figScript_coverage_contours_generic
+
+**Figure 10**:
+* B: tSeries_plotVoxeltipleRms
+* C: summary_modelPred_vs_testRetest
+
+**Supplementary 1**: VOTRC for each subject
+* meshimg_screenShot + Photoshop savvy
+
+**Supplementary 2**: Distribution of pRF parameters
+* A: figScript_coverage_contours_generic
+* B: summary_roiSurfaceAreas
+* C: summary_histogram_allVoxels_multipleSubs_bootstrap
+
+**Supplementary 3**: Right VOTRC FOV, same voxels
+* Like Figure 4
+
+**Supplementary 4**: Stimulus dependency, left and right VOTRC FOV — choosing the voxels of those that pass the word or checkerboard threshold 
+* Like Figure 5
+
+**Supplementary 5**: Mean map
+* Like Figure 5
 
 
 
