@@ -11,13 +11,13 @@ Journal of Vision, April 2017 Volume 17, Issue 4
 
 * Reference 2:  About to happen
 
-### Software dependencies
+# Software dependencies
 
 * To run the localizers and checkerboards we rely on [vistadisp](https://github.com/vistalab/vistadisp)
 * For bars in words we rely on [knkutils](https://github.com/kendrickkay/knkutils)
 * For analyses we rely on this repository and [vistasoft](https://github.com/vistalab/vistasoft)
 
-# Experiments
+# Experimental Methods
 
 Rosemary will get her Chen emails describing the methods and paste them in here.
 
@@ -30,9 +30,7 @@ Rosemary will get her Chen emails describing the methods and paste them in here.
 ### Software that controlled the presentation
 
 # Analyses
-### Stimulus set
-### Software that controlled the presentation
 
-## We will look for critical analysis functions within this repository
+## We identify critical analysis functions within this repository
 ## If we can connect them to specific figures, that would be best
 
