@@ -32,8 +32,15 @@ The localizer was modified from Anthony Stigliani's code package. The steps to m
 1.  Install the code here: https://github.com/astigliani/fLoc which will set up the directories (data, functions, scripts, and stimuli). Documentation for this code is at: http://vpnl.stanford.edu/fLoc/. 
 2.  Go into the **stimuli** directory. Delete all directories except the **scrambled**.
 3.  Next we set up the face stimuli: Copy the **adult_grayBackground** directory from _____ and place it at the same level as **scrambled**.
-4.  Next we set up the word stimuli: Copy the **hebrew** directory from ____ and put it at the same level as **scrambled** 
-5.  Now we're ready to run. Open the runMe_ScriptLocalizer_tiled.m script
+4.  Next we set up the word stimuli: Copy the **hebrew** directory from ____ and put it at the same level as **scrambled**. 
+5.  Now we're ready to run. Open the runMe_ScriptLocalizer_tiled.m script.
+6.  Edit subject.name in the second cell. 
+7.  Run the script. It takes about 30sec for the stimuli to load.
+
+**Other notes**:
+* Task: The subject hits a button every time a scrambled image appears. This may occur 0 or 1 time within a word and face block or 4x in a row (when the scrambled images are shown in its own block). The subject performance displayed at the end is incorrect ... never got around to fixing that.
+
+* It is REALLY IMPORTANT that you hit ‘g’ at the end of the run. There will be instructions on the screen that tell you to “hit g to continue" so if you are good at following instructions you should be fine. The order that the categories are displayed (they’re randomized between subjects) will be lost if you forget this step. 
 
 ## Checkerboard pRF methods
 ### Stimulus set
