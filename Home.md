@@ -7,7 +7,7 @@ Rosemary Le, Nathan Witthoft, Michal Ben-Shachar and Brian Wandell
 Journal of Vision, April 2017 Volume 17, Issue 4
 ```
 
-* Reference 2:  About to happen
+* Reference 2:  In progress. 
 
 # Software dependencies
 
