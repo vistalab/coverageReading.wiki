@@ -56,10 +56,14 @@ The location of the saved image matrix will be indicated in the params.saveMatri
 
 # Analyses
 
-## We identify critical analysis functions within this repository
-## If we can connect them to specific figures, that would be best
+## Scripts (if applicable) corresponding to specific figures in the FOV paper:
+These scripts can be found in coverageReading/figures/
 
-* Building the FOV images
-* How RL made her figures
+**Figure 1**: 
+* Screenshots of the experiment
+**Figure 2**: 
+* Screenshots of the experiment
+* figScript_coverage_individual.m
+
 
 
