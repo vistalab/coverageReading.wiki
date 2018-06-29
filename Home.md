@@ -18,8 +18,19 @@ Journal of Vision, April 2017 Volume 17, Issue 4
 # Experimental Methods
 
 ## Localizer methods
+
+The localizer was modified from Anthony Stigliani's code package. The steps to modify the code are described in this section.
+
 ### Stimulus set
+
+**Face stimuli**: TODO: store somewhere that is not github
+
+**Word stimuli**: TODO: store somewhere that is not github
+
 ### Software that controlled the presentation
+
+1. Install the code here: https://github.com/astigliani/fLoc which will set up the directories (data, functions, scripts, and stimuli). Documentation for this code is at: http://vpnl.stanford.edu/fLoc/. 
+2.  Next set up the **stimuli** directory. 
 
 ## Checkerboard pRF methods
 ### Stimulus set
@@ -41,7 +52,7 @@ The location of the saved image matrix will be indicated in the params.saveMatri
 ## Bars with words, faces, and objects pRF methods
 ### Stimulus set
 
-**TODO** The image files are large and don't work well with github ... put them somewhere else. 
+**TODO** The image files are large and github can't handle them ... put them somewhere else. 
 
 ### Software that controlled the presentation
 
