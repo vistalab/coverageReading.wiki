@@ -34,6 +34,10 @@ Make sure this repository is in your Matlab path.
 
 `params = ret(params)`
 
+The checker retinotopy will then run.
+
+The location of the saved image matrix will be indicated in the params.saveMatrix field. 
+
 ## Bars with words, faces, and objects pRF methods
 ### Stimulus set
 
