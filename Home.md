@@ -56,7 +56,7 @@ The location of the saved image matrix will be indicated in the params.saveMatri
 
 # Analyses
 
-## Scripts (if applicable) corresponding to specific figures in the FOV paper:
+## Scripts (if applicable) corresponding to the figures in the FOV paper:
 These scripts can be found in coverageReading/figures/
 
 **Figure 1**: 
