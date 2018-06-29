@@ -27,7 +27,7 @@ Rosemary will get her Chen emails describing the methods and paste them in here.
 ### Stimulus set
 ### Software that controlled the presentation
 
-## Bars with words pRF methods
+## Bars with words, faces, and objects pRF methods
 ### Stimulus set
 ### Software that controlled the presentation
 
@@ -35,4 +35,8 @@ Rosemary will get her Chen emails describing the methods and paste them in here.
 
 ## We identify critical analysis functions within this repository
 ## If we can connect them to specific figures, that would be best
+
+* Building the FOV images
+* How RL made her figures
+
 
