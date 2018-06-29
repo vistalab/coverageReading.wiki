@@ -19,11 +19,15 @@ Journal of Vision, April 2017 Volume 17, Issue 4
 
 Rosemary will get her Chen emails describing the methods and paste them in here.
 
-## Localizer experiment
+## Localizer methods
 ### Stimulus set
 ### Software that controlled the presentation
 
-## Bars with words and other stuff
+## Checkerboard pRF methods
+### Stimulus set
+### Software that controlled the presentation
+
+## Bars with words pRF methods
 ### Stimulus set
 ### Software that controlled the presentation
 
