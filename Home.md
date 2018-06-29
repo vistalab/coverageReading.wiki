@@ -17,15 +17,21 @@ Journal of Vision, April 2017 Volume 17, Issue 4
 
 # Experimental Methods
 
-Rosemary will get her Chen emails describing the methods and paste them in here.
-
 ## Localizer methods
 ### Stimulus set
 ### Software that controlled the presentation
 
 ## Checkerboard pRF methods
 ### Stimulus set
+The stimulus is included in the **vistadisp** repository. 
+Make sure this repository is in your Matlab path. 
+
 ### Software that controlled the presentation
+1. Navigate to coverageReading/retinotopyStimuli/
+2. In the Matlab command window, type:
+
+`load paramsForRet_5min.mat`
+`params = ret(params)`
 
 ## Bars with words, faces, and objects pRF methods
 ### Stimulus set
@@ -35,7 +41,7 @@ Rosemary will get her Chen emails describing the methods and paste them in here.
 ### Software that controlled the presentation
 
 1.  Go to this page: http://kendrickkay.net/analyzePRF/  and follow steps 1-5 under Stimulus presentation code. 
-2.  In the script call_retinotopyKnk.m (located in coverageReading/retinotopyStimuli/knkret/) make the necessary edits in the cell "modify here"
+2.  In the script call_retinotopyKnk.m (located in coverageReading/retinotopyStimuli/) make the necessary edits in the cell "modify here"
 3. Run it!
 
 **Other notes**
