@@ -1,6 +1,12 @@
 This wiki describes Rosemary Le's experimental work and analysis in two papers
 
 * Reference 1:  JOV paper
+```
+[The field of view available to the cortical reading circuitry (2017)](http://jov.arvojournals.org/article.aspx?articleid=2618824&resultClick=1)
+Rosemary Le, Nathan Witthoft, Michal Ben-Shachar and Brian Wandell
+Journal of Vision, April 2017 Volume 17, Issue 4
+```
+
 * Reference 2:  About to happen
 
 ### Software dependencies
@@ -10,11 +16,21 @@ This wiki describes Rosemary Le's experimental work and analysis in two papers
 
 # Experiments
 
+
+Rosemary will get her Chen emails describing the methods and paste them in here.
+
 ## Localizer experiment
+### Stimulus set
+### Software that controlled the presentation
 
 ## Bars with words and other stuff
+### Stimulus set
+### Software that controlled the presentation
 
 # Analyses
+### Stimulus set
+### Software that controlled the presentation
 
-## We will look for critical functions within this repository
+## We will look for critical analysis functions within this repository
+## If we can connect them to specific figures, that would be best
 
