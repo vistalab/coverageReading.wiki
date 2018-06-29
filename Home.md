@@ -31,6 +31,7 @@ Make sure this repository is in your Matlab path.
 2. In the Matlab command window, type:
 
 `load paramsForRet_5min.mat`
+
 `params = ret(params)`
 
 ## Bars with words, faces, and objects pRF methods
