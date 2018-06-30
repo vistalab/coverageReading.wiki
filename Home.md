@@ -14,6 +14,7 @@ Journal of Vision, April 2017 Volume 17, Issue 4
 * To run the localizers and checkerboards we rely on [vistadisp](https://github.com/vistalab/vistadisp)
 * For bars in words we rely on [knkutils](https://github.com/kendrickkay/knkutils)
 * For analyses we rely on this repository and [vistasoft](https://github.com/vistalab/vistasoft)
+* @Rosemary - Is Psychtoolbox-3 also required?
 
 # Experimental Methods
 
