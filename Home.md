@@ -14,8 +14,9 @@ Journal of Vision, April 2017 Volume 17, Issue 4
 * For the localizer experiment, we rely on [fLoc](https://github.com/VPNL/fLoc)
 * For checkerboard retinotopy, we rely on [vistadisp](https://github.com/vistalab/vistadisp)
 * For object retinotopy (words, falsefont, etc), we rely on [knkutils](https://github.com/kendrickkay/knkutils)
+* Psychtoolbox is required to display all stimuli
 * For analyses, we rely on this repository and [vistasoft](https://github.com/vistalab/vistasoft)
-* Psychtoolbox is required to display the stimuli as well. 
+
 
 # Experimental Methods
 
