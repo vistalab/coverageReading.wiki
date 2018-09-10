@@ -1,4 +1,4 @@
-This wiki describes Rosemary Le's experimental work and analysis in two papers
+This wiki describes Rosemary Le's experimental work and analysis in two papers:
 
 * [The field of view available to the cortical reading circuitry, 2017](http://jov.arvojournals.org/article.aspx?articleid=2618824&resultClick=1)
 ```
@@ -79,68 +79,54 @@ The location of the saved image matrix will be indicated in the params.saveMatri
 *  A params file with all information (stimulus, subject responses) is saved to the same directory where this call_retinotopyKnk.m script is located.
 
 # Analyses
+## Key Figures
 
-## Scripts (if applicable) corresponding to the figures in the FOV paper:
-These scripts can be found in coverageReading/figures/
+**Individual FOV (with pRF centers and half max contour)**   
+figScript_coverage_individual.m  
+E.g. Figure 4 in FOV paper  
 
-**Figure 1**: 
-* Screenshots of the experiment
 
-**Figure 2**: 
-* Screenshots of the experiment
-* figScript_coverage_individual.m
+**Group average FOV (with half max contour)**   
+figScript_coverage_contours_generic.m   
+E.g. Figure 3C in FOV paper   
 
-**Figure 3**:
-* A: meshimg_screenShot.m + Photoshop savvy
-* B: figScript_coverage_contours_generic_individual.m
-* C: figScript_coverage_contours_generic.m
 
-**Figure 4**:
-* figScript_coverage_contours_generic_individual
+**Group average FOV with bootstrapped confidence interval**  
+figScript_coverage_bootstrapOverIndividuals.m  
+E.g. Figure 8B and D in FOV paper  
 
-**Figure 5**:
-* figScript_coverage_contours_generic
 
-**Figure 6**:
-* A: summary_individual_varExp
-* B: tSeries_plotVoxelMultipleRms
-* C: figScript_coverage_contours_generic
+**Variance explained for each subject**  
+summary_individual_varExp.m  
+E.g. Figure 6A in FOV paper  
 
-**Figure 7**:
-* A: meshimg_screenShot
-* B: figScript_coverage_bootstrapOverIndividuals.m +
-figScript_coverage_contours_generic +
-powerpoint savvy
 
-**Figure 8**:
-* A and C: figScript_coverage_contours_generic_individual
-* B and D: figScript_coverage_bootstrapOverIndividuals.m +
-figScript_coverage_contours_generic +
-powerpoint savvy
+**Time series for a single voxel, multiple data types**   
+tSeries_plotVoxelMultipleRms.m  
+E.g. Figure 6B in FOV paper  
 
-**Figure 9**:
-* figScript_coverage_contours_generic
 
-**Figure 10**:
-* B: tSeries_plotVoxeltipleRms
-* C: summary_modelPred_vs_testRetest
+**ROI definition on the mesh**  
+meshimg_screenShot.m  
+E.g. Figure 7A in FOV paper  
 
-**Supplementary 1**: VOTRC for each subject
-* meshimg_screenShot + Photoshop savvy
 
-**Supplementary 2**: Distribution of pRF parameters
-* A: figScript_coverage_contours_generic
-* B: summary_roiSurfaceAreas
-* C: summary_histogram_allVoxels_multipleSubs_bootstrap
+**Distribution of Relative_rmse in an ROI**  
+summary_modelPred_vs_testRetest.m  
+E.g. Figure 10C in FOV paper  
+ 
 
-**Supplementary 3**: Right VOTRC FOV, same voxels
-* Like Figure 4
+**PRF centers, colored by subjects**  
+figScript_coverage_centers_group.m  
+E.g. Figure 2 in pRF paper  
 
-**Supplementary 4**: Stimulus dependency, left and right VOTRC FOV — choosing the voxels of those that pass the word or checkerboard threshold 
-* Like Figure 5
+**Pairwise comparison of a ret model parameter in a heat map**  
+summary_pairwise_heatMapWithFittedLine.m  
+E.g. Figure 3 in pRF paper  
 
-**Supplementary 5**: Mean map
-* Like Figure 5
+**Overlapping histograms of a ret model parameter**  
+summary_histogram_spline.m  
+E.g. Figure 6B in pRF paper 
 
 
 
